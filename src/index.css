@@ -1,0 +1,103 @@
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@600;700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500;600&display=swap');
+
+:root {
+  --bg: #10100e;
+  --panel: #171613;
+  --panel-strong: #1d1b17;
+  --panel-hot: #272018;
+  --field: #12110f;
+  --field-focus: #1b1714;
+  --button: #1b1a16;
+  --line: #343129;
+  --line-strong: #5a5547;
+  --light-edge: rgba(255, 255, 255, 0.05);
+  --text: #e8e5d8;
+  --text-soft: #b9b29f;
+  --muted: #817967;
+  --accent: #ff3b30;
+  --accent-ink: #180706;
+  --signal: #4af626;
+  --heading: 'Space Grotesk', 'PingFang SC', sans-serif;
+  --body: 'IBM Plex Sans', 'PingFang SC', sans-serif;
+  --mono: 'IBM Plex Mono', 'SFMono-Regular', monospace;
+  font: 16px/1.5 var(--body);
+  color: var(--text);
+  background: var(--bg);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* {
+  box-sizing: border-box;
+  letter-spacing: 0;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+}
+
+body {
+  position: relative;
+  min-height: 100svh;
+  margin: 0;
+  overflow: hidden;
+  overflow-x: hidden;
+  background:
+    repeating-linear-gradient(
+      0deg,
+      rgba(255, 255, 255, 0.018) 0,
+      rgba(255, 255, 255, 0.018) 1px,
+      transparent 1px,
+      transparent 4px
+    ),
+    var(--bg);
+}
+
+body::before {
+  content: '';
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  opacity: 0.22;
+  background-image:
+    linear-gradient(90deg, rgba(255, 255, 255, 0.03) 1px, transparent 1px),
+    linear-gradient(rgba(255, 255, 255, 0.03) 1px, transparent 1px);
+  background-size: 32px 32px;
+}
+
+button,
+input,
+textarea {
+  font: inherit;
+}
+
+button,
+input,
+textarea,
+select {
+  color: inherit;
+}
+
+button {
+  -webkit-tap-highlight-color: transparent;
+}
+
+a {
+  color: inherit;
+}
+
+h1,
+h2,
+h3,
+p {
+  margin: 0;
+}
+
+::selection {
+  background: var(--accent);
+  color: var(--accent-ink);
+}
